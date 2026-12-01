@@ -2,7 +2,7 @@
   "name": "@gamesaloon/rollback-rapier",
   "version": "0.2.0",
   "description": "Rapier (deterministic build) adapter for rollback netcode: snapshot, restore, hash, bit-exact resimulation.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

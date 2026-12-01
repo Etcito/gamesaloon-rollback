@@ -1,7 +1,7 @@
 {
   "name": "gamesaloon-rollback",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "workspaces": [
     "packages/*"

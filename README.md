@@ -227,6 +227,8 @@ Version 0.2.0 of both packages: early, not published, not battle-tested outside 
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). The Rapier adapter uses
+[ETCITO LICENSE v1.1](LICENSE) applies to the Etcito software. The Rapier adapter uses
 `@dimforge/rapier3d-deterministic-compat` (Apache-2.0, Dimforge) as a peer dependency and credits ideas from Sketchbook (MIT); see
 `packages/rapier/NOTICE`.
+
+See [Licensing](LICENSING.md) for Etcito software, examples and third-party material.
